@@ -1,0 +1,14 @@
+{
+  "albums": [
+    {
+      "id": "1773708976395",
+      "url": "https://www.youtube.com/watch?v=QyKlQPwhYqU",
+      "title": "You'd Be So Nice To Come Home To",
+      "album": "Concierto",
+      "artist": "Jim Hall",
+      "timestamp": "2026-03-17T00:56:23.264Z",
+      "status": "success",
+      "filePath": "/Users/rivenhung/youtube-downloader/downloads/You'd Be So Nice To Come Home To.webm"
+    }
+  ]
+}
